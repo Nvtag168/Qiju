@@ -16,7 +16,7 @@ fun TodayScreen(store: LifeStore, version: Int, onChanged: () -> Unit) {
     var collected by remember { mutableStateOf(false) }
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(26.dp))
         DayHeader("今天", "十二月十一日 · 周五 · 合肥 阴 8°", skyPhase = 1)
         Spacer(Modifier.height(22.dp))
 

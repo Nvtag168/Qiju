@@ -34,7 +34,7 @@ fun MeScreen(store: LifeStore, version: Int, onChanged: () -> Unit) {
 
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(26.dp))
             DayHeader("起居 · 我的", "十二月 · 日子在往前走，数得出来。", skyPhase = 4,
                 gear = true, onGear = { sheet = true })
             Spacer(Modifier.height(20.dp))

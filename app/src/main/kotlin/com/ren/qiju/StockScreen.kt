@@ -16,7 +16,7 @@ fun StockScreen(store: LifeStore, version: Int, onChanged: () -> Unit) {
     val sum = store.stockSum()
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(26.dp))
         DayHeader("采买", "快没了的先记下，别等用完才想起。", skyPhase = 4)
         Spacer(Modifier.height(22.dp))
 

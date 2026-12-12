@@ -2,13 +2,13 @@ package com.ren.qiju
 
 /** 更新日志：每发一版，在最前面加一条。 */
 
-const val CURRENT_VERSION = "v1.0.0.2"
+const val CURRENT_VERSION = "v1.0.0.4"
 
 data class Release(val version: String, val date: String, val points: List<String>)
 
 val RELEASES: List<Release> = listOf(
     Release(
-        "v1.0.0.2", "12-11", listOf(
+        "v1.0.0.4", "12-11", listOf(
             "正式版：从 v0.99 试用版转正",
             "昼卡顶部有亮边、底下有薄影，和暖沙纸分得开了",
             "夜卡左上角透出一点陶土暖光，深蓝不再是死板一块",

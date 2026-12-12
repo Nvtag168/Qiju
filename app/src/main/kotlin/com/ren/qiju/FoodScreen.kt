@@ -30,7 +30,7 @@ fun FoodScreen(store: LifeStore, version: Int, onChanged: () -> Unit) {
     }
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(26.dp))
         DayHeader("吃喝", "今晚吃什么都行，摇出来就吃。", skyPhase = 3)
         Spacer(Modifier.height(22.dp))
 
